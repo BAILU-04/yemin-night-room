@@ -1,6 +1,6 @@
 # BAILU — Night Room
 
-柴佳丽 / BAILU 的可交互 3D 创作房间。公开地址：[BAILU-04.github.io/yemin-night-room](https://bailu-04.github.io/yemin-night-room/)。这是独立的 GitHub Pages 版本，保留房间、CRT 电视、作品磁带、电脑、雨夜音效与镜头过渡。
+柴佳丽 / BAILU 的可交互 3D 创作房间。公开地址：[bailu-04.github.io/yemin-night-room](https://bailu-04.github.io/yemin-night-room/)。这是独立的 GitHub Pages 版本，保留房间、CRT 电视、作品磁带、电脑、雨夜音效与镜头过渡。
 
 ## 本地预览与发布
 
@@ -20,7 +20,7 @@ python3 -m http.server 4178 --directory dist
 - [MOSSLUME 画廊](https://bailu-04.github.io/yemin-night-room/gallery.html)：4 张封面、实机、概念与标题加载画面。
 - [来源署名](https://bailu-04.github.io/yemin-night-room/credits.html)。
 
-项目目录来自 2026-10-26（北京时间）核验的 GitHub 公开仓库，包括工具与 Skill 6 个、交互与游戏 4 个、个人主页与资料仓库 3 个。MOSSLUME 对应 `forest-island-necesse`；百妖牌馆试玩链接指向该项目的 `game-thirteen/`。所有外部项目与仓库链接保持原地址。
+项目目录来自 2026-10-26（北京时间）核验的 GitHub 公开仓库，包括工具与 Skill 6 个、交互与游戏 4 个、个人主页与资料仓库 3 个。MOSSLUME 对应 `Mosslume`；百妖牌馆试玩链接指向该项目的 `game-thirteen/`。所有外部项目与仓库链接保持原地址。
 
 个人资料在 `dist/content.json`，目录在 `dist/github-projects.json`。轻量版内容位于 `dist/index.html`，电视节目位于 `dist/scene/channels/`，磁带和电脑内容位于 `dist/scene/desktop.js` 与 `dist/scene/pc/basic.js`；更新作品时需同步这些位置。
 
