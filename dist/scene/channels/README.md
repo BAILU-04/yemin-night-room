@@ -1,4 +1,4 @@
-# Yemin scene channels
+# BAILU scene channels
 
 Copy the twelve JavaScript files here to `dist/scene/channels/`, and copy `../assets/` to `dist/assets/`.
 

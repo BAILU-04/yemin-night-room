@@ -1,6 +1,6 @@
-# Yemin — Night Room
+# BAILU — Night Room
 
-柴佳丽 / Yemin 的可交互 3D 创作房间。公开地址：[BAILU-04.github.io/yemin-night-room](https://bailu-04.github.io/yemin-night-room/)。这是独立的 GitHub Pages 版本，保留房间、CRT 电视、作品磁带、电脑、雨夜音效与镜头过渡。
+柴佳丽 / BAILU 的可交互 3D 创作房间。公开地址：[BAILU-04.github.io/yemin-night-room](https://bailu-04.github.io/yemin-night-room/)。这是独立的 GitHub Pages 版本，保留房间、CRT 电视、作品磁带、电脑、雨夜音效与镜头过渡。
 
 ## 本地预览与发布
 
@@ -28,4 +28,4 @@ python3 -m http.server 4178 --directory dist
 
 本版本按用户指定参考，基于 [Felix Rieseberg](https://felixrieseberg.com/) 的公开网页、场景和交互源文件进行个人化。原场景设计与代码归原作者所有，未将其标为开源授权，也不代表原作者的主页或合作项目。逐项照片、环境音和音乐署名保留于房间内的 CREDITS 卡片及 `dist/credits.html`。
 
-Three.js 运行库与其 MIT 许可位于 `dist/vendor/three-0.169.0/`；字体文件及其许可保留于 `dist/fonts/`。房间家具与道具来源包括 [Poly Haven](https://polyhaven.com/models)，音效来源与 Creative Commons 署名可在 CREDITS 中查看。个人资料和项目属于柴佳丽 / Yemin，项目截图来自对应公开项目，MOSSLUME 画廊图像由用户提供。
+Three.js 运行库与其 MIT 许可位于 `dist/vendor/three-0.169.0/`；字体文件及其许可保留于 `dist/fonts/`。房间家具与道具来源包括 [Poly Haven](https://polyhaven.com/models)，音效来源与 Creative Commons 署名可在 CREDITS 中查看。个人资料和项目属于柴佳丽 / BAILU，项目截图来自对应公开项目，MOSSLUME 画廊图像由用户提供。

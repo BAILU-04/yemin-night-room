@@ -16,5 +16,5 @@
   const boot=document.createElement('script');boot.src=siteURL('scene/boot.js');boot.onload=()=>{const scene=document.createElement('script');scene.type='module';scene.src=siteURL('scene/desktop.js');scene.onerror=()=>BM.plain();document.body.append(scene);};document.body.append(boot);};
   css.onload=mount;css.onerror=()=>BM.plain();if(css.sheet)mount();
   const titles={home:'创作房间',about:'关于我',work:'作品',posts:'项目文档',online:'找到我'};
-  addEventListener('hashchange',()=>{document.title='Yemin / 柴佳丽 — '+(titles[location.hash.slice(1)]||titles.home);});
+  addEventListener('hashchange',()=>{document.title='BAILU / 柴佳丽 — '+(titles[location.hash.slice(1)]||titles.home);});
 })();

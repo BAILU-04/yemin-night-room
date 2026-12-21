@@ -147,7 +147,7 @@ function drawTapeLabel(config) {
     g.fillStyle = PAPER; g.fillRect(0, 0, W, 160);
     g.fillStyle = config.accent; g.fillRect(0, 0, 112, 160);
     text(g, String(config.number || '00').padStart(2, '0'), 23, 104, 48, INK, 700, MONO);
-    text(g, 'YEMIN / PERSONAL ARCHIVE', 140, 35, 18, '#5a6159', 600, MONO);
+    text(g, 'BAILU / PERSONAL ARCHIVE', 140, 35, 18, '#5a6159', 600, MONO);
     fit(g, config.label || config.title, 137, 111, 68, 718, INK, 800);
     line(g, 140, 134, 983, 134, '#aaa891');
     g.translate(974, 97); g.rotate(-Math.PI / 2);
@@ -161,7 +161,7 @@ function paintProject(g, config, state) {
   const slide = config.slides[index], count = config.slides.length;
   g.fillStyle = config.background || DARK; g.fillRect(0, 0, W, H);
   g.fillStyle = config.accent; g.fillRect(60, 49, 9, 9);
-  text(g, `YEMIN ARCHIVE / ${String(config.number).padStart(2, '0')}`, 84, 60, 18, config.accent, 600, MONO);
+  text(g, `BAILU ARCHIVE / ${String(config.number).padStart(2, '0')}`, 84, 60, 18, config.accent, 600, MONO);
   g.textAlign = 'right'; text(g, config.category.toUpperCase(), 962, 60, 17, '#b9c9bf', 500, MONO); g.textAlign = 'left';
   fit(g, config.title.toUpperCase(), 59, 128, 59, 905, PAPER, 800);
   const box = [60, 159, 904, 431];
@@ -187,11 +187,11 @@ function paintIntro(g, config, state) {
   const { elapsed, reduced, images, index, phase } = state;
   const slide = config.slides[index];
   g.fillStyle = '#23232b'; g.fillRect(0, 0, W, H);
-  text(g, 'YEMIN / PERSONAL ARCHIVE', 60, 62, 19, config.accent, 600, MONO);
+  text(g, 'BAILU / PERSONAL ARCHIVE', 60, 62, 19, config.accent, 600, MONO);
   g.textAlign = 'right'; text(g, 'SIDE A · HELLO', 964, 62, 18, '#c2c0ba', 500, MONO); g.textAlign = 'left';
   line(g, 60, 86, 964, 86, '#6d6774');
-  text(g, 'YEMIN', 56, 234, 94, PAPER, 800);
-  text(g, '柴佳丽', 61, 282, 26, config.accent, 600, MONO);
+  text(g, 'BAILU', 56, 234, 94, PAPER, 800);
+  text(g, 'CHAI JIALI', 61, 282, 26, config.accent, 600, MONO);
   text(g, '柴佳丽', 59, 354, 45, PAPER, 600);
   paragraph(g, '做工具，做界面，\n也做一点小游戏。'.replace('\n', ''), 61, 426, 331, 28, 3, '#d2d3c7');
   text(g, 'MACOS / WEB / GAMES', 61, 548, 18, config.accent, 500, MONO);
@@ -225,7 +225,7 @@ export function createTape(options) {
     cassette: { shell: config.shell, drawLabel: drawTapeLabel(config) },
     mount({ canvas, ctx, width = W, height = H, audio = null }) {
       const g = ctx || canvas?.getContext('2d');
-      if (!g) throw new Error('Yemin tape requires a Canvas 2D context');
+      if (!g) throw new Error('BAILU tape requires a Canvas 2D context');
       const cw = Number.isFinite(+width) && +width > 0 ? +width : W;
       const ch = Number.isFinite(+height) && +height > 0 ? +height : H;
       const sc = Math.min(cw / W, ch / H);

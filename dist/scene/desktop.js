@@ -252,7 +252,7 @@ let filmMusic=OPT.tv_music!=="off", filmMusT=-1e9, cdTook=false;   // the film's
 // ?hometape=0: the room without the cassette (the film plays from nowhere, as before); the power button stays.
 const DECK={on:true,t:-1e9,btn:null}, DECK_DARK=new THREE.Color("#06070d");
 // fly: 1 on its way out, 2 on its way in (and threading); held: out by the visitor's EJECT, so it stays out
-const HT={g:null,in:true,held:false,stopped:false,fly:0,title:"Yemin World",slot:"CH 00",label:"TAPE · YEMIN WORLD"};
+const HT={g:null,in:true,held:false,stopped:false,fly:0,title:"BAILU World",slot:"CH 00",label:"TAPE · BAILU WORLD"};
 const homeUp=()=>DECK.on&&HT.in&&!HT.fly&&!HT.stopped;   // the film's cassette is in a running deck, and playing
 const homeDue=()=>DECK.on&&!HT.stopped&&(HT.in||!HT.held);   // ... or on its way there (the CD player holds for the film through a swap)
 // <<< vcrdeck
@@ -356,7 +356,7 @@ function deckOff(t){ sx.setTransform(K,0,0,K,0,0); sx.fillStyle="#06070d"; sx.fi
 const PAINT = {
   home(t){ if(!DECK.on) return deckOff(t);   // (vcrdeck)
     if(homeOnTV()&&homeFrame(t)){ rasterFill=!!homeMod?.fill; sx.setTransform(K,0,0,K,0,0); if(!CYC.tv&&t-Math.max(pageT,homeStartT)<2500){ osd("▶ PLAY",60,82); osd("CH 00",900,82,"right"); } return homeAvg; }
-    const s=stipple("home",{bg:"#1c2bd4",ink:"#f3f1ff",big:["YEMIN","WORLD"],sub:"I BUILD THINGS  ·  CH 00"}); sx.drawImage(s,0,0); sx.setTransform(K,0,0,K,0,0); orbits(s.ink,t);
+    const s=stipple("home",{bg:"#1c2bd4",ink:"#f3f1ff",big:["BAILU","WORLD"],sub:"I BUILD THINGS  ·  CH 00"}); sx.drawImage(s,0,0); sx.setTransform(K,0,0,K,0,0); orbits(s.ink,t);
     if(HT.g&&(!HT.in||HT.fly)) osd(!HT.held?"LOADING…":HT.fly?"EJECT":"NO TAPE",60,82);   // the film's cassette is out (the visitor's EJECT), or on its way back in (vcrdeck)
     else if(HT.stopped){ osd("■ STOP",60,82); if(reduce||Math.floor(t/600)%2===0) osd("PRESS PLAY",480,668,"center"); }
     else if(userT<Infinity||t-revealT<HOME_DELAY) osd("▶ PLAY",60,82); else if(reduce||Math.floor(t/600)%2===0) osd("PRESS PLAY",60,82);   // the film waits for a click or a key
@@ -2913,7 +2913,7 @@ const extLink=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${esc(t)}</a
 function showCredits(){
   openSheet("credits","Credits",`<ul class="cred">${CREDITS.map(([t,a,au,u,v])=>`<li>${extLink(u,t)} · ${au?extLink(au,a):esc(a)} · ${extLink(CC_BY[v],"CC BY "+v)}, adapted</li>`).join("")}</ul>`+
     `<p class="cred0">CC0, with thanks: sounds by ${CC0.map(([a,n])=>extLink(`${FS}${a}/sounds/${n}/`,a)).join(", ")}; furniture and props from ${extLink("https://polyhaven.com/models","Poly Haven")}.</p>`+
-    `<p class="cred0">Room design reference: ${extLink("https://felixrieseberg.com/","Felix Rieseberg")}. Personalized for Yemin.</p>`);
+    `<p class="cred0">Room design reference: ${extLink("https://felixrieseberg.com/","Felix Rieseberg")}. Personalized for BAILU.</p>`);
   if(credOn()){ document.body.classList.add("credcard"); credits.lift();
     $("#p-body").querySelectorAll("a").forEach((a,i)=>{ a.onfocus=()=>credits.focus(i); a.onblur=()=>credits.focus(-1); }); }
   live("Credits");
@@ -2929,9 +2929,9 @@ $("#credits").onclick=e=>{ e.stopPropagation(); click("button"); if(state.sheet=
 // Interviews: a sheet over whatever page is showing. The camera goes to the radio cassette player, whose tape starts; on a
 // desktop the tape's inlay card comes up with the list (the sheet's HTML stays in the page, out of sight, for keyboards and
 // screen readers), on a phone the list is the sheet. Closing it goes back to the page it was opened over.
-const IV_BAKED=[["GitHub","https://github.com/BAILU-04",""],["Original site","https://bailu-04.github.io/",""],["Xiaohongshu","https://www.xiaohongshu.com/user/profile/60bcd4b20000000001002d49",""]];
+const IV_BAKED=[["GitHub","https://github.com/BAILU-04",""],["Original site","https://bailu-04.github.io/",""]];
 const IV_HOST=Array.isArray(window.__BM?.interviews)?window.__BM.interviews.filter(it=>Array.isArray(it)&&typeof it[0]==="string"&&it[0].trim()&&/^https:\/\//.test(it[1]||"")).slice(0,12).map(it=>[it[0].trim(),it[1],typeof it[2]==="string"?it[2].trim().slice(0,16):""]):[];
-const INTERVIEWS=IV_HOST.length?IV_HOST:IV_BAKED, IV_LABEL=String(window.__BM?.interviewsLabel||(IV_HOST.length?"":"YEMIN")).slice(0,12);
+const INTERVIEWS=IV_HOST.length?IV_HOST:IV_BAKED, IV_LABEL=String(window.__BM?.interviewsLabel||(IV_HOST.length?"":"BAILU")).slice(0,12);
 // what a visitor reads it as (Felix, 17 Oct: "podcasts")
 const IV_TITLE=String(window.__BM?.interviewsTitle||"Links").trim().slice(0,14);
 function showInterviews(){

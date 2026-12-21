@@ -139,7 +139,7 @@ export function createCredits(THREE, ctx){
       cc0.forEach(([a,id],i)=>{ p.push(L2(a,`${c.fs}${a}/sounds/${id}/`)); if(i<cc0.length-1) p.push({text:", "}); });
       if(c.props) p.push({text:(cc0.length?"; ":"")+"furniture and props from "},L2(c.props[0],c.props[1]),{text:"."});
       out.push(null,p); }   // (null: a blank line before the thanks, if there's room)
-    if(c.reference) out.push(null,[{text:"Room design reference: "},L2(c.reference[0],c.reference[1]),{text:". Personalized for Yemin."}]);
+    if(c.reference) out.push(null,[{text:"Room design reference: "},L2(c.reference[0],c.reference[1]),{text:". Personalized for BAILU."}]);
     return {out,links}; }
   // words onto lines of at most `max` letters; a line that runs on is indented two
   function wrap(par,max){
